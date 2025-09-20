@@ -50,10 +50,16 @@ UCID exposes a rich set of flags to customize your ID generation flow. Here's a 
 | `--verbose`         | Return the full options object including the generated ID           | `false` |
 | `--help`            | Display help message with usage examples                            | `-`     |
 
-## 🧪 Example
+## 🧪 Examples
 
-Generate a timestamped ID with uppercase letters and symbols:
+Generate a timestamped ID:
 
 ```bash
 npx unique-custom-id --no-numbers --timestamp=suffix --timestampFormat=unix
+```
+
+Generate UUID:
+
+```bash
+npx unique-custom-id --format=uuid
 ```

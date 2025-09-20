@@ -91,3 +91,5 @@ ucid.format('hex');
 
 - Use predefined formats for consistency across environments.
 - For hashing-like formats (`sha`, `md5`, etc.), remember these are **not** actual cryptographic hashes — just structural mimics.
+
+> **Next up →** [**CLI**](https://github.com/calebephrem/unique-custom-id/wiki/CLI)
