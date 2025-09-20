@@ -50,3 +50,7 @@ Each ID is:
 - 🔒 Collision-resistant
 - 🧠 Human-readable
 - 🌀 Composed of multiple entropy-rich segments
+
+> **Next up →** [**Configuration Options**](https://github.com/calebephrem/unique-custom-id/wiki/Configuration-Options)
+
+

@@ -34,3 +34,5 @@ Here’s what makes UCID stand out:
 
 - 💥 **Almost no collision probability**  
   Designed to scale across distributed systems without any ID conflicts
+
+> **Next up →** [**Usage**](https://github.com/calebephrem/unique-custom-id/wiki/Usage)

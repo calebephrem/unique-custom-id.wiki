@@ -275,3 +275,5 @@ ucid({
       : reject(new Error('User must be authenticated.')),
 });
 ```
+
+> **Next up →** [**Predefined Formats**](https://github.com/calebephrem/unique-custom-id/wiki/Predefined-Formats)

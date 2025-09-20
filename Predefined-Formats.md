@@ -28,6 +28,8 @@ ucid({
 
 Each format supports multiple aliases for convenience. For example, `'uuid'`, `'uuidv4'`, `'universal'`, and `'universal-id'` all point to the same configuration.
 
+## 📃 Predefined Format List
+
 Here’s a list of supported formats and their aliases:
 
 - `uuid`, `uuidv4`, `universal`, `universal-id`
@@ -61,28 +63,28 @@ Here’s a list of supported formats and their aliases:
 
 ```js
 ucid.format('uuid'); // uuidv4, universal or universal-id also works
-// Result: 368463db-db52-768a-499b-88e1b6698036
+// Result: dfe4e75c-c765-3cbe-012f-4e7651664b51
 
 ucid.format('sha');
 // Result: b216a7459df37c38b701ac2b5ad1ad5c634260f2
 
 ucid.format('nanoid');
-// Result: G3diDfj4Y4dZtjFxke9Js
+// Result: ejw86nXOHfVdAF47xNZBZ
 
 ucid.format('cuid');
-// Result: c25u32ul06423krgbcuygdpce
+// Result: cisg9117yq8fn6xjsrjtdamxh
 
 ucid.format('shortuuid');
-// Result: 9xk3zj1g
+// Result: a47031b5-5597-9828-65d1f632
 
 ucid.format('mongo');
-// Result: 507f1f77bcf86cd799439011
+// Result: ea06fd984b10b1b03a672c54
 
 ucid.format('ts-id');
-// Result: 20250920-7zcqaoo0-t1mtis3v
+// Result: 20250920-t315ny-d4huye
 
 ucid.format('hex');
-// Result: 4f8c9a7e-9b2d4c1f-3a6e7d2b
+// Result: 9f5ada13-58cb5d69-4394f491-ee975ef8
 ```
 
 ## ✅ Remember
