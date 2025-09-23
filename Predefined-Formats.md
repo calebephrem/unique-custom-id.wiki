@@ -58,6 +58,15 @@ Here’s a list of supported formats and their aliases:
 - `short`, `mini`, `ghost`, `phantom`, `ninja`
 - `shortuuid`, `short-uuid`, `short-uuidv4`
 - `hex`, `hexadecimal`
+- `shortucid`, `short-ucid`
+- `snake-case`
+- `separatorless`, `sepless`, `separator-less`
+- `zulu`
+- `slug`
+- `dna`
+- `leet`
+- `caps`, `capsid`, `caps-id`
+- `wordy`
 
 ## 🧪 Usage Examples
 
@@ -74,7 +83,7 @@ ucid.format('nanoid');
 ucid.format('cuid');
 // Result: cisg9117yq8fn6xjsrjtdamxh
 
-ucid.format('shortuuid');
+ucid.format('short-uuid');
 // Result: a47031b5-5597-9828-65d1f632
 
 ucid.format('mongo');
@@ -85,6 +94,9 @@ ucid.format('ts-id');
 
 ucid.format('hex');
 // Result: 9f5ada13-58cb5d69-4394f491-ee975ef8
+
+ucid.format('short-ucid');
+// Result: brxgx5ab-gwc1vvpa-osw3dm5c
 ```
 
 ## ✅ Remember
